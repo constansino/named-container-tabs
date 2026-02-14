@@ -1,0 +1,158 @@
+/*
+ * Named Container Tabs - manual install version
+ * Copy this file content into userChrome.css
+ */
+
+:root {
+  --named-container-1: "01";
+  --named-container-2: "02";
+  --named-container-3: "03";
+  --named-container-4: "04";
+  --named-container-5: "05";
+  --named-container-6: "06";
+  --named-container-7: "07";
+  --named-container-8: "08";
+  --named-container-9: "09";
+  --named-container-10: "10";
+  --named-container-11: "11";
+  --named-container-12: "12";
+  --named-container-13: "13";
+  --named-container-14: "14";
+  --named-container-15: "15";
+  --named-container-16: "16";
+  --named-container-17: "17";
+  --named-container-18: "18";
+}
+
+.tab-context-line {
+  display: none !important;
+}
+
+#tabbrowser-tabs .tabbrowser-tab[usercontextid]:is([selected], [visuallyselected], [multiselected]) .tab-background {
+  border: 2px solid var(--identity-icon-color) !important;
+  opacity: 0.85 !important;
+}
+
+#tabbrowser-tabs .tabbrowser-tab:is(
+  [usercontextid="1"],
+  [usercontextid="2"],
+  [usercontextid="3"],
+  [usercontextid="4"],
+  [usercontextid="5"],
+  [usercontextid="6"],
+  [usercontextid="7"],
+  [usercontextid="8"],
+  [usercontextid="9"],
+  [usercontextid="10"],
+  [usercontextid="11"],
+  [usercontextid="12"],
+  [usercontextid="13"],
+  [usercontextid="14"],
+  [usercontextid="15"],
+  [usercontextid="16"],
+  [usercontextid="17"],
+  [usercontextid="18"]
+):not([pinned]) .tab-label-container {
+  gap: 2px !important;
+}
+
+#tabbrowser-tabs .tabbrowser-tab:is(
+  [usercontextid="1"],
+  [usercontextid="2"],
+  [usercontextid="3"],
+  [usercontextid="4"],
+  [usercontextid="5"],
+  [usercontextid="6"],
+  [usercontextid="7"],
+  [usercontextid="8"],
+  [usercontextid="9"],
+  [usercontextid="10"],
+  [usercontextid="11"],
+  [usercontextid="12"],
+  [usercontextid="13"],
+  [usercontextid="14"],
+  [usercontextid="15"],
+  [usercontextid="16"],
+  [usercontextid="17"],
+  [usercontextid="18"]
+):not([pinned]) .tab-label-container::before {
+  content: var(--named-container-label);
+  display: inline-flex;
+  align-self: flex-start;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  padding: 1px 6px;
+  border-radius: 999px;
+  color: var(--identity-icon-color, currentColor);
+  background: color-mix(
+    in srgb,
+    var(--identity-icon-color, currentColor) 18%,
+    transparent
+  );
+  border: 1px solid color-mix(
+    in srgb,
+    var(--identity-icon-color, currentColor) 38%,
+    transparent
+  );
+}
+
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="1"] {
+  --named-container-label: var(--named-container-1);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="2"] {
+  --named-container-label: var(--named-container-2);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="3"] {
+  --named-container-label: var(--named-container-3);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="4"] {
+  --named-container-label: var(--named-container-4);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="5"] {
+  --named-container-label: var(--named-container-5);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="6"] {
+  --named-container-label: var(--named-container-6);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="7"] {
+  --named-container-label: var(--named-container-7);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="8"] {
+  --named-container-label: var(--named-container-8);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="9"] {
+  --named-container-label: var(--named-container-9);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="10"] {
+  --named-container-label: var(--named-container-10);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="11"] {
+  --named-container-label: var(--named-container-11);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="12"] {
+  --named-container-label: var(--named-container-12);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="13"] {
+  --named-container-label: var(--named-container-13);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="14"] {
+  --named-container-label: var(--named-container-14);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="15"] {
+  --named-container-label: var(--named-container-15);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="16"] {
+  --named-container-label: var(--named-container-16);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="17"] {
+  --named-container-label: var(--named-container-17);
+}
+#tabbrowser-tabs .tabbrowser-tab[usercontextid="18"] {
+  --named-container-label: var(--named-container-18);
+}
