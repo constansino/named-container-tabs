@@ -102,6 +102,36 @@
   );
 }
 
+#tabbrowser-tabs .tabbrowser-tab[usercontextid][pinned] > .tab-stack > .tab-content::after {
+  content: var(--named-container-label);
+  position: absolute;
+  inset-inline: 2px;
+  bottom: 2px;
+  display: block;
+  max-width: calc(100% - 4px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: center;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  padding: 0 3px;
+  border-radius: 999px;
+  pointer-events: none;
+  color: var(--identity-icon-color, currentColor);
+  background: color-mix(
+    in srgb,
+    var(--identity-icon-color, currentColor) 18%,
+    transparent
+  );
+  border: 1px solid color-mix(
+    in srgb,
+    var(--identity-icon-color, currentColor) 38%,
+    transparent
+  );
+}
 #tabbrowser-tabs .tabbrowser-tab[usercontextid="1"] {
   --named-container-label: var(--named-container-1);
 }
@@ -156,3 +186,4 @@
 #tabbrowser-tabs .tabbrowser-tab[usercontextid="18"] {
   --named-container-label: var(--named-container-18);
 }
+
